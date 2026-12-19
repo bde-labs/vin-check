@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vin-check"
+version = "0.1.0"
+description = "Check one saved 17-character VIN check digit offline."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["vin", "check-digit", "vehicle", "transcription", "nhtsa", "offline"]
+
+[project.scripts]
+vin-check = "vin_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/vin-check"
+Issues = "https://github.com/bde-labs/vin-check/issues"
+
+[tool.setuptools]
+packages = ["vin_check"]
